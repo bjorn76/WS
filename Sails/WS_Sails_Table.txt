@@ -1,9 +1,12 @@
 Brand	Type	Size	Year	Class
-Loftsails	Speedscape	4.1	2027	FreeRace
-Loftsails	Speedscape	4.7	2027	FreeRace
-Loftsails	Speedscape	5.4	2027	FreeRace
-Loftsails	Speedscape	6.0	2027	FreeRace
-Loftsails	Speedscape	6.7	2027	FreeRace
-Loftsails	Speedscape	7.4	2027	FreeRace
-Loftsails	Speedscape	8.2	2027	FreeRace
+Simmer Sails	Evoq	3.7	2024	Wave
+Simmer Sails	Evoq	4.0	2024	Wave
+Simmer Sails	Evoq	4.2	2024	Wave
+Simmer Sails	Evoq	4.5	2024	Wave
+Simmer Sails	Evoq	4.7	2024	Wave
+Simmer Sails	Evoq	5.0	2024	Wave
+Simmer Sails	Evoq	5.3	2024	Wave
+Simmer Sails	Evoq	5.6	2024	Wave
+Simmer Sails	Evoq	5.9	2024	Wave
+Simmer Sails	Evoq	6.2	2024	Wave
 
