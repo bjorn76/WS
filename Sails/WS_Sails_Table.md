@@ -14,6 +14,7 @@
 | Simmer Sails | SCR | 7.8 | 2013 | 483 | 217 | 8 | 4 |  | FIXED | 460/25 | SDM |
 | Simmer Sails | SCR | 8.4 | 2015 | 503 | 226 | 8 | 4 |  | Fixed | 490 | SDM |
 | Simmer Sails | 2XC | 7.8 | 2016 | 479 | 219 | 6 | 2 |  | Fixed | 460 | SDM/RDM |
+| Simmer Sails | Novex | 6.5 | 2016 | 443 | 195 | 5 | 0 |  | Fixed | 430 | SDM/RDM |
 | Simmer Sails | SCR | 7.0 | 2016 | 455 | 214 | 8 | 4 |  | Fixed | 430 | SDM |
 | Simmer Sails | Blacktip | 3.7 | 2017 | 354 | 144 | 4 | 0 |  | Vario | 340 | RDM |
 | Simmer Sails | Blacktip | 4.0 | 2017 | 367 | 148 | 4 | 0 |  | Vario | 340 | RDM |
