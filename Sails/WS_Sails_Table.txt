@@ -1,12 +1,11 @@
 Brand	Type	Size	Year	Class
-Simmer Sails	Evoq	3.7	2024	Wave
-Simmer Sails	Evoq	4.0	2024	Wave
-Simmer Sails	Evoq	4.2	2024	Wave
-Simmer Sails	Evoq	4.5	2024	Wave
-Simmer Sails	Evoq	4.7	2024	Wave
-Simmer Sails	Evoq	5.0	2024	Wave
-Simmer Sails	Evoq	5.3	2024	Wave
-Simmer Sails	Evoq	5.6	2024	Wave
-Simmer Sails	Evoq	5.9	2024	Wave
-Simmer Sails	Evoq	6.2	2024	Wave
+Simmer Sails	Icon	4.4	2008	Wave
+Simmer Sails	Icon	4.7	2008	Wave
+Simmer Sails	Icon	5.0	2008	Wave
+Simmer Sails	Icon	5.3	2008	Wave
+Simmer Sails	Icon	5.6	2008	Wave
+Simmer Sails	Icon	5.9	2008	Wave
+Simmer Sails	Icon	6.2	2008	Wave
+Simmer Sails	SCR	10.9	2010	Slalom
+Simmer Sails	SCR	11.8	2010	Slalom
 
