@@ -24,6 +24,7 @@
 | Simmer Sails | V-Max | 6.6 | 2018 | 442 | 197 | 6 | 0 |  | fixed | 430 |  |
 | Simmer Sails | SCR | 7.8 | 2019 | 478 | 224 | 8 | 4 |  | Fixed | 460 | SDM |
 | Simmer Sails | Novex | 5.9 | 2020 | 431 | 181 | 5 | 0 |  | Fixed | 430 | SDM/RDM |
+| Simmer Style | Blacktip | 5.3 | 2021 | 418 | 174 | 4 | 0 |  | Fixed | 400 | RDM |
 | Simmer Sails | Evoq | 4.5 | 2024 | 382 | 157 | 4 | 0 | 2.9 | Fixed | 370 | RDM |
 | Simmer Sails | Evoq | 5.0 | 2024 | 405 | 164 | 5 | 0 | 3.1 | Fixed | 400 | RDM |
 | Simmer Sails | Evoq | 5.9 | 2024 | 442 | 176 | 5 | 0 | 3.3 | Fixed | 430 | RDM |
