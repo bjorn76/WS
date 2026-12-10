@@ -1,4 +1,7 @@
 Brand	Type	Size	Year	Class
+Simmer Sails	Icon	3.5	2008	Wave
+Simmer Sails	Icon	3.8	2008	Wave
+Simmer Sails	Icon	4.1	2008	Wave
 Simmer Sails	Icon	4.4	2008	Wave
 Simmer Sails	Icon	4.7	2008	Wave
 Simmer Sails	Icon	5.0	2008	Wave
@@ -6,6 +9,4 @@ Simmer Sails	Icon	5.3	2008	Wave
 Simmer Sails	Icon	5.6	2008	Wave
 Simmer Sails	Icon	5.9	2008	Wave
 Simmer Sails	Icon	6.2	2008	Wave
-Simmer Sails	SCR	10.9	2010	Slalom
-Simmer Sails	SCR	11.8	2010	Slalom
 

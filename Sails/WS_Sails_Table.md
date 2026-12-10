@@ -1,5 +1,6 @@
 | Brand | Model | Size | Year | Luff | Boom | Battens | Cams | Weight | Head | Mast | SDM/RDM |
 |---|---|---|---|---|---|---|---|---|---|---|---|
+| NeilPryde | V6 | 8.0 | 2007 | 498 | 215 | 6 | 2 | 5 | Fixed | 490 | SDM |
 | NeilPryde | V6 | 8.5 | 2007 | 509 | 224 | 6 | 2 | 5.2 | Fixed | 490 | SDM |
 | Simmer Sails | Icon | 5.3 | 2008 | 425 | 177 | 5 | 0 |  | Fixed | 400 | RDM |
 | Simmer Sails | SCR | 6.3 | 2010 | 448 | 189 | 7 | 4 |  | Fixed | 430 | SDM |
